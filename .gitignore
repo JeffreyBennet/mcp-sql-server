@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+logs/
+*.egg-info/
+dist/
+build/
+.DS_Store
+schema_analysis_*.json
